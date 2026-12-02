@@ -1,0 +1,251 @@
+/* ——————————————————————————————————————
+   VARIÁVEIS DE CORES
+   —————————————————————————————————————— */
+   :root {
+    --cor-texto: #cfcdcd;      
+    --cor-accent: #ffffff;     
+    --cor-texto-menu: #3498DB; 
+    --cor-texto-h1: #ffffff; 
+    --cor-texto-h2: #e4e4e4; 
+
+
+    
+  }
+  
+  /* ——————————————————————————————————————
+     SCROLL SUAVE
+     —————————————————————————————————————— */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* ——————————————————————————————————————
+     FUNDO CINZA
+     —————————————————————————————————————— */
+  body {
+    font-family: sans-serif;
+    background:
+      linear-gradient(rgba(31,34,37,0.7), rgba(173, 174, 179, 0.7)),
+      url('../assets/img/fundo_cinza.jpg') no-repeat center center fixed;
+    background-size: cover, cover;
+    color: var(--cor-texto);
+    line-height: 1.6;
+  }
+  
+  /* ——————————————————————————————————————
+     COMPENSAÇÃO DA NAVBAR FIXA
+     —————————————————————————————————————— */
+  main {
+    padding-top: 4rem;
+  }
+  
+  /* ——————————————————————————————————————
+     DESTAQUE DE LINK ATIVO
+     —————————————————————————————————————— */
+  section:target {
+    outline: 2px solid var(--cor-accent);
+    outline-offset: -1rem;
+  }
+  section {
+    transition: outline 0.3s ease;
+  }
+  
+  /* ——————————————————————————————————————
+     RESET BÁSICO
+     —————————————————————————————————————— */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* ——————————————————————————————————————
+     NAVBAR FIXA
+     —————————————————————————————————————— */
+  .navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    padding: 0.5rem 0;
+  }
+  .navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+  }
+  .navbar li + li {
+    margin-left: 2rem;
+  }
+  .navbar a {
+    color: var(--cor-accent);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .navbar a:hover {
+    text-decoration: underline;
+  }
+  
+  /* ——————————————————————————————————————
+     SEÇÕES
+     —————————————————————————————————————— */
+  section {
+    padding: 4rem 2rem;
+    min-height: 100vh;
+  }
+  section h1 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+  }
+  
+  /* ——————————————————————————————————————
+     FORMULÁRIO
+     —————————————————————————————————————— */
+  form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+  }
+  form label {
+    margin-top: 1rem;
+  }
+  form input,
+  form textarea {
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: none;
+    border-radius: 4px;
+  }
+  form button {
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    background: var(--cor-accent);
+    color: var(--cor-primaria);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  form button:hover {
+    opacity: 0.9;
+  }
+  
+  /* ——————————————————————————————————————
+     FOOTER
+     —————————————————————————————————————— */
+  footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgb(37, 37, 37);
+  }
+  
+  /* ——————————————————————————————————————
+     ESTILO INDIVIDUAL DE CADA ITEM
+     —————————————————————————————————————— */
+  
+  /* ——————————————————————————————————————
+   ESTILO SEÇÃO SOBRE
+   —————————————————————————————————————— */
+  .navbar a.menu-sobre {
+    color:          var(--cor-texto-menu);    /* Cor do texto */
+    font-size:      1.5rem;      /* Tamanho da fonte */
+    font-style:     italic;      /* Estilo da fonte */
+    text-transform: capitalize;   /* Transformação de texto */
+  }
+  
+  #sobre h1 {
+    color:      var(--cor-texto-h1);         /* mesmo tom do menu */
+    font-size:  2.5rem;      /* destaque maior */
+    font-style: italic;     /* mantém o estilo */
+    text-align: center;       /* alinhamento */
+  }
+  #sobre p {
+    color: var(--cor-texto);
+    font-size: 1.2rem;
+    text-align: justify;    /* justificado para leitura */
+    line-height: 1.8;
+  }
+  
+   /* ——————————————————————————————————————
+   ESTILO SEÇÃO FORMAÇÃO
+   —————————————————————————————————————— */
+  .navbar a.menu-formacao {
+    color:          var(--cor-texto-menu);    /* Cor do texto */
+    font-size:      1.5rem;      /* Tamanho da fonte */
+    font-style:     italic;      /* Estilo da fonte */
+    text-transform: capitalize;   /* Transformação de texto */
+  }
+  
+  #formacao h1 {
+    color: var(--cor-texto-h1);
+    font-size: 2.2rem;
+    font-style: normal;
+    text-align: center;
+  }
+  #formacao p {
+    color: var(--cor-texto);
+    font-size: 3.0rem;
+    margin-bottom: 0.5rem;
+    list-style-position: inside;
+  }
+  
+   /* ——————————————————————————————————————
+   ESTILO SEÇÃO PORTFÓLIO
+   —————————————————————————————————————— */
+  .navbar a.menu-portfolio {
+    color:          var(--cor-texto-menu);    /* Cor do texto */
+    font-size:      1.5rem;      /* Tamanho da fonte */
+    font-style:     italic;      /* Estilo da fonte */
+    text-transform: capitalize;   /* Transformação de texto */
+  }
+  
+  #portfolio h1 {
+    color: var(--cor-texto-h1);
+    font-size: 1.5rem;
+    text-align: left;
+  }
+  #portfolio article {
+    margin-bottom: 1.5rem;
+  }
+  #portfolio article h2 {
+    color: var(--cor-texto-h2);
+    font-size: 1.5rem;
+  }
+  #portfolio article p {
+    color: var(--cor-texto);
+    font-size: 1.0rem;
+    text-align: left;
+  }
+  
+  /* 4) CONTATO */
+  .navbar a.menu-contato {
+    color:          var(--cor-texto-menu);    /* Cor do texto */
+    font-size:      1.5rem;      /* Tamanho da fonte */
+    font-style:     italic;      /* Estilo da fonte */
+    text-transform: capitalize;   /* Transformação de texto */
+  }
+  
+  #contato h1 {
+    color: var(--cor-texto-h1);
+    font-size: 2rem;
+    font-style: italic;
+    text-align: center;
+  }
+  #contato form {
+    background-color: rgba(0,0,0,0.3);
+    padding: 1.5rem;
+    border-radius: 6px;
+  }
+  #contato label {
+    color: var(--cor-texto);
+    font-size: 0.95rem;
+  }
+  #contato input,
+  #contato textarea {
+    font-size: 1rem;
+  }
+  #contato button {
+    font-size: 1rem;
+    font-weight: bold;
+  }
+  
+  
